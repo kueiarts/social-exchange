@@ -145,10 +145,14 @@ No scraping, no cookie extraction, no messages, follow lists or automatic Instag
 - See `VALIDATION.md` for actual checks and manual acceptance steps. No real credentials are needed for tests.
 - API adapter and extension sources are included. No build step or external dependency is required for the runtime.
 
+## Source architecture
+
+[Source layout, build pipeline and development checks](docs/ARCHITECTURE.md).
+
 ## Publication and rights
 
 Source code is supplied under MIT (see LICENSE); third-party platform content, data, images, names and marks are excluded from this license. Artistic text/branding and research documentation are not automatically released under the code license. This repository is independent of Instagram and Meta. No endorsement is implied.
 
 ## Author
 
-Yu-Chien Kuei (桂語謙) / [KUEIARTS](https://www.kueiarts.com/) / Xenoesis Lab. Independent artistic research. Related projects: [Nipple Color System](https://kueiarts.github.io/nipple-color-system/) and [Bopomofo CAPTCHA](https://kueiarts.github.io/bopomofo-captcha/).
+© 2026 Yu-Chien Kuei (桂語謙) / [KUEIARTS](https://www.kueiarts.com/) / Xenoesis Lab.

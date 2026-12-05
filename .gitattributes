@@ -1,0 +1,8 @@
+# Generated distribution files
+site/** linguist-generated=true
+/index.html linguist-generated=true
+
+# Canonical source files
+src/** -linguist-generated
+/public_charts.js -linguist-generated
+extension/** -linguist-generated

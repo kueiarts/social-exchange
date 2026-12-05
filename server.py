@@ -130,7 +130,8 @@ class Graph:
         return {'id':str(profile['id']),'username':profile['username'],'records':records,'after':after,'older':older,'invalid':invalid,'scanned':len(media['data']),'observed_at':now.isoformat()}
 
 def make_handler(graph):
-    html=Path(__file__).with_name('index.html').read_bytes()
+    from build_local import compose_local
+    html=compose_local().encode('utf-8')
     session_token=secrets.token_urlsafe(32)
     class Handler(BaseHTTPRequestHandler):
         def log_message(self,*args): pass

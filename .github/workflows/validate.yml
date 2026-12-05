@@ -13,6 +13,9 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - run: python build_local.py --check
+      - run: python build_public.py
+      - run: git diff --exit-code -- site/index.html
       - run: python -m unittest test_local test_history
       - run: python -m py_compile server.py
       - run: node --check extension/panel.js && node --check extension/worker.js
