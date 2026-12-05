@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "Social Exchange \u2014 Trading Terminal",
+  "version": "0.8.6",
+  "description": "Local simulated social market and research terminal. No real trades.",
+  "minimum_chrome_version": "116",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEApmBS2zc6Yd2GmQll7/Iz2yqGJR7NsNBmIU+Bh1nDF0sk34DvRRUSrBXHqEsqeNbrR6Min+qbdMbz4cVpK9Raa1GB0P5wbtnSKW9Y+owpbc1LeykC5gB//qRfGTyIFGxKIb+KfB376F9FhoOZ6pr1vqiiqL5b4aeVHzpaYZZtwXLszH/ApTsyCtwzjhdE0twE9oBjTI7UOPfabKeRwQJB+k6+8pIeZLDhqI5hiacTEK2YX53gHiGSuF4XSM2+e5+NJyHcKymlED+f95GKWbSR/SV2YQ6Ol494aHJ35gky496L7OZfrr4Bity7tNQ4ylyuHAiE3XYrJZ6oMmlxldlB8QIDAQAB",
+  "permissions": [
+    "sidePanel"
+  ],
+  "host_permissions": [
+    "https://www.instagram.com/*",
+    "https://instagram.com/*",
+    "http://127.0.0.1/*"
+  ],
+  "background": {
+    "service_worker": "worker.js"
+  },
+  "action": {
+    "default_title": "Social Exchange"
+  },
+  "side_panel": {
+    "default_path": "panel.html"
+  },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'none'; frame-src http://127.0.0.1:8765; connect-src http://127.0.0.1:8765; style-src 'self';"
+  }
+}

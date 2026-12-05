@@ -1,0 +1,15 @@
+local-settings.json
+.env
+.env.*
+*.pem
+*.key
+__pycache__/
+*.pyc
+.DS_Store
+*ledger*.json
+*observations*.json
+*.zip
+*.crx
+
+# Local-only working material
+_private/

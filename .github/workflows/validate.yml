@@ -1,0 +1,25 @@
+name: Validate local adapter and scripts
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: python -m unittest test_local test_history
+      - run: python -m py_compile server.py
+      - run: node --check extension/panel.js && node --check extension/worker.js
+      - run: |
+          python - <<'PY'
+          import re
+          from pathlib import Path
+          Path('/tmp/terminal.js').write_text('\n'.join(re.findall(r'<script>(.*?)</script>', Path('index.html').read_text(), re.S)))
+          PY
+          node --check /tmp/terminal.js

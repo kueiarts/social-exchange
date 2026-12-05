@@ -1,0 +1,204 @@
+[
+  {
+    "file": "introduction.png",
+    "source": "index.html",
+    "index_sha256": "ac029bc4c9162e3ca0d74981511b56da778588245222447083fc1647133da77d",
+    "viewport_css": [
+      1200,
+      900
+    ],
+    "device_scale_factor": 2,
+    "padding_css": 72,
+    "size_px": [
+      2688,
+      2516
+    ],
+    "sha256": "acebe8a62eed2d7f5496523b35052d9d34711ce3e33a6b4a5a900c7290762ac9",
+    "source_state": "Public introduction, no API or account",
+    "font": "Arial/system fallback; no remote fonts requested"
+  },
+  {
+    "file": "research-valuation.png",
+    "source": "index.html",
+    "index_sha256": "ac029bc4c9162e3ca0d74981511b56da778588245222447083fc1647133da77d",
+    "viewport_css": [
+      1200,
+      900
+    ],
+    "device_scale_factor": 2,
+    "padding_css": 72,
+    "size_px": [
+      1810,
+      1292
+    ],
+    "sha256": "1b94f3db3cca8bec88c088f6dbb889c8facd7561191dc73e56db4e4763756792",
+    "source_state": "Public illustrative valuation, no participant data",
+    "font": "Arial/system fallback; no remote fonts requested"
+  },
+  {
+    "file": "extension-terminal.png",
+    "source": "index.html",
+    "source_state": "v0.8.6 synthetic terminal DOM; capture_terminal.py; not installed extension",
+    "viewport_css": [
+      420,
+      1200
+    ],
+    "device_scale_factor": 2,
+    "padding_css": 72,
+    "size_px": [
+      1128,
+      2688
+    ],
+    "sha256": "c1252a620ef47bbe1ea9ab6f6fa32b08bc1887ee6f5c210cdb9df6feef7d24e7",
+    "source_sha256": "ac029bc4c9162e3ca0d74981511b56da778588245222447083fc1647133da77d"
+  },
+  {
+    "file": "public-access.png",
+    "source": "site/index.html",
+    "source_state": "Public access selector",
+    "viewport_css": [
+      1200,
+      960
+    ],
+    "device_scale_factor": 2,
+    "padding_css": 72,
+    "size_px": [
+      2528,
+      792
+    ],
+    "sha256": "ece24fb8d261ed9204388c2b2c412f5667439a7d459323bafb6e5996bd0599df",
+    "source_sha256": "1b545e14474da77b1622f5828bec8a08c7d5d362e9829703c10a204fab028317"
+  },
+  {
+    "file": "specimen-catalogue.png",
+    "source": "specimen_assets.py",
+    "source_state": "Authored contact sheet of generated assets; not a UI screenshot",
+    "viewport_css": [
+      1200,
+      960
+    ],
+    "device_scale_factor": 2,
+    "padding_css": 72,
+    "size_px": [
+      2400,
+      1868
+    ],
+    "sha256": "0013775edc1b9ba8e2d1e52ef082d2fa0433103a8562817beec14d3622a4a04f",
+    "source_sha256": "f700189d84273160689cb0e70e8ccde8132e4d37d6ee40eacf165f41063bbb54"
+  },
+  {
+    "file": "macbook-context.svg",
+    "source": "make_2026_figures.py + capture_public090.py",
+    "sha256": "6036f24150999d804d52fd3979df0a35f4b8eb2cb7c035b7898221dd017b6207",
+    "source_state": "v0.8.11 scripted 2026 example; synthetic model outputs, not real historical data. Fig. A uses author-provided snapshot and frame."
+  },
+  {
+    "file": "example-portfolio.svg",
+    "source": "make_2026_figures.py + capture_public090.py",
+    "sha256": "3f52a996612643fc9bd18b44d983760556b57f4b558d0baa9d3d098b874eb585",
+    "source_state": "v0.8.11 scripted 2026 example; synthetic model outputs, not real historical data. Fig. A uses author-provided snapshot and frame."
+  },
+  {
+    "file": "macbook-context.png",
+    "source": "make_2026_figures.py + capture_public090.py",
+    "sha256": "10ffd11ec554293a50d14615f2cc37eed49a97293045098a594e682f5ef2183e",
+    "source_state": "v0.8.11 scripted 2026 example; synthetic model outputs, not real historical data. Fig. A uses author-provided snapshot and frame.",
+    "size_px": [
+      2048,
+      1402
+    ]
+  },
+  {
+    "file": "example-portfolio.png",
+    "source": "make_2026_figures.py + capture_public090.py",
+    "sha256": "1495677bccc1d00f1695399496f112aeb26ae2e1d2d42f882f4a2d4440b0305c",
+    "source_state": "v0.8.11 scripted 2026 example; synthetic model outputs, not real historical data. Fig. A uses author-provided snapshot and frame.",
+    "size_px": [
+      1400,
+      1188
+    ]
+  },
+  {
+    "file": "example-portfolio-live.png",
+    "source": "site/index.html / routed Chromium",
+    "sha256": "f5496afb24c822ca38b6c2866eed25e0591a093e45b053e99accb960093ed543",
+    "source_state": "v0.8.11 scripted 2026 example; synthetic model outputs, not real historical data. Fig. A uses author-provided snapshot and frame.",
+    "size_px": [
+      2208,
+      2482
+    ],
+    "viewport_css": [
+      1200,
+      900
+    ],
+    "device_scale_factor": 2,
+    "padding_css": 72,
+    "index_sha256": "0f956778af0d6e69e364ed9fcb712df54980337a516ff838e5a70552013e4d4a"
+  },
+  {
+    "file": "example-history.svg",
+    "source": "make_2026_figures.py / capture_public090.py",
+    "sha256": "999dc4f89853f783c3ca4b3da15b8a86492043dee4e4ada90badd1e9aa287d94",
+    "source_state": "v0.8.12 paired publication figures; unchanged v0.8.11 synthetic 2026 model replay"
+  },
+  {
+    "file": "example-allocation.svg",
+    "source": "make_2026_figures.py / capture_public090.py",
+    "sha256": "98b49d885cdc87f4077de6ab9746c96ec26be1b45899bf6cb7bf225fa08b3d6e",
+    "source_state": "v0.8.12 paired publication figures; unchanged v0.8.11 synthetic 2026 model replay"
+  },
+  {
+    "file": "example-history.png",
+    "source": "make_2026_figures.py / capture_public090.py",
+    "sha256": "6f210b1e9a7e913aed9c945e8e9234927ec0453b4967ad328ba31585eea570b7",
+    "source_state": "v0.8.12 paired publication figures; unchanged v0.8.11 synthetic 2026 model replay",
+    "size_px": [
+      1520,
+      1140
+    ]
+  },
+  {
+    "file": "example-allocation.png",
+    "source": "make_2026_figures.py / capture_public090.py",
+    "sha256": "d09a2614b19e60abb7ee09a3fb8e0c8095f9182ad2f6762b6b71e3255bd31290",
+    "source_state": "v0.8.12 paired publication figures; unchanged v0.8.11 synthetic 2026 model replay",
+    "size_px": [
+      1520,
+      1140
+    ]
+  },
+  {
+    "file": "example-figure-web.png",
+    "source": "test_figures.py / routed Chromium",
+    "sha256": "6fc3b4fd1ac9185fd14a9c302ac6bcd8e49dce0854c985e52917bb197db22ede",
+    "source_state": "v0.8.12 paired publication figures; unchanged v0.8.11 synthetic 2026 model replay",
+    "size_px": [
+      2528,
+      1204
+    ],
+    "viewport_css": [
+      1440,
+      960
+    ],
+    "device_scale_factor": 2,
+    "padding_css": 72,
+    "index_sha256": "f57003bf1ce0c7795945debf81f0b904924b1e462ff18b5a10471b3d09340510"
+  },
+  {
+    "file": "example-figure-mobile.png",
+    "source": "test_figures.py / routed Chromium",
+    "sha256": "0bffbed566b4805489ef9414f47205fe0680c11a334b90d1e55d5060fb01cf5e",
+    "source_state": "v0.8.12 paired publication figures; unchanged v0.8.11 synthetic 2026 model replay",
+    "size_px": [
+      996,
+      1668
+    ],
+    "viewport_css": [
+      390,
+      960
+    ],
+    "device_scale_factor": 2,
+    "padding_css": 72,
+    "index_sha256": "f57003bf1ce0c7795945debf81f0b904924b1e462ff18b5a10471b3d09340510"
+  }
+]
